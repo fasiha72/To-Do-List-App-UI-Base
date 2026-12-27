@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks | Todo App</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="min-h-screen bg-slate-50 text-slate-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <div class="max-w-6xl mx-auto px-5 py-5 flex justify-between items-center">
+            <h2 class="text-xl font-bold text-violet-600">
+                ✓ My Daily Tasks
+            </h2>
+
+            <p class="text-sm text-slate-500">
+                Make Today Count ✨
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-5 py-10">
+
+        <!-- Welcome Section -->
+        <section class="mb-8">
+            <p class="text-xs font-bold tracking-widest text-violet-600">
+                YOUR PERSONAL TASK MANAGER
+            </p>
+
+            <h1 class="text-3xl md:text-4xl font-extrabold mt-2">
+                Plan Your Day,
+                <span class="text-violet-600">Your Way.</span>
+            </h1>
+
+            <p class="text-slate-500 mt-3">
+                A little progress each day adds up to big results.
+            </p>
+        </section>
+
+        <!-- Add Task Form -->
+        <section class="bg-white rounded-2xl shadow-sm p-6 mb-7">
+            <h2 class="text-xl font-bold mb-5">
+                Add a New Task
+            </h2>
+
+            <form class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-end">
+
+                <div>
+                    <label for="task" class="block text-sm font-semibold mb-2">
+                        Task Title
+                    </label>
+
+                    <input type="text" id="task" placeholder="Enter your task"
+                        class="w-full border border-slate-200 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-violet-400">
+                </div>
+
+                <div>
+                    <label for="date" class="block text-sm font-semibold mb-2">
+                        Due Date
+                    </label>
+
+                    <input type="date" id="date"
+                        class="w-full border border-slate-200 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-violet-400">
+                </div>
+
+                <div>
+                    <label for="priority" class="block text-sm font-semibold mb-2">
+                        Priority
+                    </label>
+
+                    <select id="priority"
+                        class="w-full border border-slate-200 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-violet-400">
+                        <option>Choose Priority</option>
+                        <option>Low</option>
+                        <option>Medium</option>
+                        <option>High</option>
+                    </select>
+                </div>
+
+                <button type="button"
+                    class="bg-violet-600 hover:bg-violet-700 text-white font-semibold rounded-lg px-5 py-3 transition">
+                    + Add Task
+                </button>
+
+            </form>
+        </section>
+
+        <!-- Tasks Section -->
+        <section class="bg-white rounded-2xl shadow-sm p-6">
+
+            <div class="flex flex-col sm:flex-row justify-between gap-4 mb-6">
+                <h2 class="text-xl font-bold">
+                    Your Tasks
+                    <span class="text-sm bg-violet-100 text-violet-700 px-2 py-1 rounded-lg">
+                        05
+                    </span>
+                </h2>
+                
+                <nav class="flex gap-2" aria-label="Task filters">
+                    <button class="bg-violet-600 text-white px-4 py-2 rounded-lg text-sm">
+                        All
+                    </button>
+
+                    <button class="bg-slate-100 text-slate-600 px-4 py-2 rounded-lg text-sm">
+                        Active
+                    </button>
+
+                    <button class="bg-slate-100 text-slate-600 px-4 py-2 rounded-lg text-sm">
+                        Completed
+                    </button>
+                </nav>
+            </div>
+
+            <ul class="divide-y divide-slate-100">
+
+                <!-- Task 1 -->
+                <li class="task-row py-5 flex flex-wrap items-center justify-between gap-4">
+                    <label class="flex items-center gap-3">
+                        <input type="checkbox" class="w-4 h-4 accent-violet-600">
+                        <span class="font-semibold">Complete HTML Assignment</span>
+                    </label>
+
+                    <div class="flex flex-wrap items-center gap-3">
+                        <span class="bg-red-100 text-red-600 px-3 py-1 rounded-md text-xs font-bold">High</span>
+                        <time class="text-sm text-slate-500">Jan 02, 2027</time>
+                        <button type="button" class="text-violet-600 text-sm font-semibold">Edit</button>
+                        <button type="button" class="text-red-500 text-sm font-semibold">Delete</button>
+                    </div>
+                </li>
+
+                <!-- Task 2 -->
+                <li class="task-row py-5 flex flex-wrap items-center justify-between gap-4">
+                    <label class="flex items-center gap-3">
+                        <input type="checkbox" class="w-4 h-4 accent-violet-600">
+                        <span class="font-semibold">Practice CSS Flexbox</span>
+                    </label>
+
+                    <div class="flex flex-wrap items-center gap-3">
+                        <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-md text-xs font-bold">Medium</span>
+                        <time class="text-sm text-slate-500">Dec 28, 2026</time>
+                        <button type="button" class="text-violet-600 text-sm font-semibold">Edit</button>
+                        <button type="button" class="text-red-500 text-sm font-semibold">Delete</button>
+                    </div>
+                </li>
+
+                <!-- Task 3 -->
+                <li class="task-row completed py-5 flex flex-wrap items-center justify-between gap-4">
+                    <label class="flex items-center gap-3">
+                        <input type="checkbox" checked class="w-4 h-4 accent-violet-600">
+                        <span class="font-semibold">Organize Project Folders</span>
+                    </label>
+
+                    <div class="flex flex-wrap items-center gap-3">
+                        <span class="bg-green-100 text-green-700 px-3 py-1 rounded-md text-xs font-bold">Low</span>
+                        <time class="text-sm text-slate-500">Dec 25, 2026</time>
+                        <button type="button" class="text-violet-600 text-sm font-semibold">Edit</button>
+                        <button type="button" class="text-red-500 text-sm font-semibold">Delete</button>
+                    </div>
+                </li>
+
+                <!-- Task 4 -->
+                <li class="task-row py-5 flex flex-wrap items-center justify-between gap-4">
+                    <label class="flex items-center gap-3">
+                        <input type="checkbox" class="w-4 h-4 accent-violet-600">
+                        <span class="font-semibold">Read JavaScript Introduction</span>
+                    </label>
+
+                    <div class="flex flex-wrap items-center gap-3">
+                        <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-md text-xs font-bold">Medium</span>
+                        <time class="text-sm text-slate-500">Dec 30, 2026</time>
+                        <button type="button" class="text-violet-600 text-sm font-semibold">Edit</button>
+                        <button type="button" class="text-red-500 text-sm font-semibold">Delete</button>
+                    </div>
+                </li>
+
+                <!-- Task 5 -->
+                <li class="task-row py-5 flex flex-wrap items-center justify-between gap-4">
+                    <label class="flex items-center gap-3">
+                        <input type="checkbox" class="w-4 h-4 accent-violet-600">
+                        <span class="font-semibold">Upload Project to GitHub</span>
+                    </label>
+
+                    <div class="flex flex-wrap items-center gap-3">
+                        <span class="bg-red-100 text-red-600 px-3 py-1 rounded-md text-xs font-bold">High</span>
+                        <time class="text-sm text-slate-500">Jan 01, 2027</time>
+                        <button type="button" class="text-violet-600 text-sm font-semibold">Edit</button>
+                        <button type="button" class="text-red-500 text-sm font-semibold">Delete</button>
+                    </div>
+                </li>
+
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 text-center py-6">
+        <p class="text-sm text-slate-500">
+            Made with ♥ for a productive day. © 2026 My Daily Tasks
+        </p>
+    </footer>
+
+</body>
+
+</html>

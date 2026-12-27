@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+button {
+    cursor: pointer;
+}
+
+.completed label span {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+.task-row {
+    transition: background 0.2s ease;
+}
+
+.task-row:hover {
+    background: #faf9ff;
+}
+
+@media (max-width: 640px) {
+    .task-row {
+        align-items: flex-start;
+    }
+}
